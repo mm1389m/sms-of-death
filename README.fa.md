@@ -97,9 +97,12 @@ PY=python3 bash verify.sh
 
 ## مستندات
 
-- [تحلیل فنی به انگلیسی](docs/en/ANALYSIS.md)
-- [راهنمای فارسی، مرحله به مرحله](docs/fa/RAHNAMA.md)
-- [نسخهٔ انگلیسی همین صفحه](README.md)
+| فارسی | English |
+|---|---|
+| [تحلیل فنی](docs/fa/ANALYSIS.md) | [Technical writeup](docs/en/ANALYSIS.md) |
+| [راهنمای استفاده](docs/fa/RAHNAMA.md) | [Usage guide](docs/en/GUIDE.md) |
+
+هر دو زبان ترجمهٔ کامل یک محتوا هستند، نه خلاصهٔ همدیگر.
 
 ## سلب مسئولیت
 
